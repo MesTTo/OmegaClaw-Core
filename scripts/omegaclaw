@@ -429,6 +429,7 @@ options() {
     llm_server_local_url="http://localhost:11434"
     image=singularitynet/omegaclaw:latest
     commchannel=irc
+    spamShield=True
     IRC_channel="${IRC_channel:-##omegaclaw}"
     TG_BOT_TOKEN="${TG_BOT_TOKEN:-}"
     TG_POLL_TIMEOUT="${TG_POLL_TIMEOUT:-20}"
@@ -471,6 +472,7 @@ options() {
         OpenAI)
             embeddingprovider="OpenAI"
             api_token_var="OPENAI_API_KEY"
+            spamShield=False
             ;;
         ASIOne)
             embeddingprovider="Local"
@@ -522,6 +524,7 @@ start() {
             "provider=${provider}"
             "embeddingprovider=${embeddingprovider}"
             "securityPolicyPath=/PeTTa/repos/OmegaClaw-Core/profile/policy.yaml"
+            "spamShield=${spamShield}"
     )
 
     if [ "${commchannel}" = "irc" ]; then
