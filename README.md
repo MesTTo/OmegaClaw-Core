@@ -1,5 +1,12 @@
 ![OmegaClaw banner](/docs/assets/banner.png)
 
+> **This fork extends OmegaClaw with a deontic-logic library.** It adds
+> **`lib_deontic`** — a defeasible deontic logic reasoning engine (Defeasible
+> Logic DL(d), Standard Deontic Logic, Event Calculus + Allen intervals, and
+> weakest-link trust) — and **`lib_directive`**, a dependency-ordered task-
+> orchestration layer built on it. See the `deontic-core` branch and the
+> pull requests opened upstream.
+
 # Meet Oma
 
 Oma is the first Telegram agent built on the OmegaClaw framework. Interacting
